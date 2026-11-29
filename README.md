@@ -1,10 +1,10 @@
 # Houston Jobs
 
-Open roles in Houston: 23 roles at 15 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=houston).** Last updated 2026-11-28.
+Open roles in Houston: 22 roles at 15 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=houston).** Last updated 2026-11-29.
 
-All 23 are listed below. Browse the newest on [warmada.com/jobs/houston](https://warmada.com/jobs/houston?utm_source=github&utm_medium=list&utm_campaign=houston).
+All 22 are listed below. Browse the newest on [warmada.com/jobs/houston](https://warmada.com/jobs/houston?utm_source=github&utm_medium=list&utm_campaign=houston).
 
-**By role:** Marketing (1) · Sales (5) · Customer Success (1) · Operations (2) · Finance (2) · Other (12)
+**By role:** Marketing (1) · Sales (4) · Customer Success (1) · Operations (2) · Finance (2) · Other (12)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever and Workday every day and keeps the postings that name a US location. A role is on this list when its posting names Houston. The section comes from keywords in the title, so a role can land in the wrong one. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
@@ -16,7 +16,7 @@ A bad listing? Email hello@warmada.com with the link.
 | --- | --- | --- | --- | --- |
 | [Samsara](https://warmada.com/companies/samsara?utm_source=github&utm_medium=list&utm_campaign=houston) | Sr. Marketing Ops Manager I | Remote - CA; Remote - Chicago; Remote - FL; Remote - Houston; Remote - PA | Nov 25 | [Apply](https://www.samsara.com/company/careers/roles/8411822?gh_jid=8411822) · [Find the hiring manager](https://warmada.com/job/samsara-sr-marketing-ops-manager-i-b00a0357-c39b-4351-ba26-d1e3168c9a4e?utm_source=github&utm_medium=list&utm_campaign=houston) |
 
-## Sales (5)
+## Sales (4)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -24,7 +24,6 @@ A bad listing? Email hello@warmada.com with the link.
 | [Human Interest](https://warmada.com/companies/human-interest?utm_source=github&utm_medium=list&utm_campaign=houston) | Partner Account Manager, Houston, TX | Houston, Texas | Nov 19 | [Apply](https://job-boards.greenhouse.io/humaninterest/jobs/8400084) · [Find the hiring manager](https://warmada.com/job/human-interest-partner-account-manager-houston-tx-f704762e-f2d9-41e7-9152-269e067e7c6c?utm_source=github&utm_medium=list&utm_campaign=houston) |
 | [Databricks](https://warmada.com/companies/databricks?utm_source=github&utm_medium=list&utm_campaign=houston) | Strategic Core Account Executive- Oil &amp; Gas | Austin, Texas; Dallas, Texas; Houston, Texas; United States | Nov 17 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8929384002) · [Find the hiring manager](https://warmada.com/job/databricks-strategic-core-account-executive-oil-and-gas-73fe24ef-8648-43b4-850b-8034f04fc8f1?utm_source=github&utm_medium=list&utm_campaign=houston) |
 | [Cohere](https://warmada.com/companies/cohere?utm_source=github&utm_medium=list&utm_campaign=houston) | Strategic Account Executive - Manufacturing | Houston | Nov 17 | [Apply](https://jobs.ashbyhq.com/cohere/40060bf5-5fb1-4969-ba7b-da27ce4a9e38) · [Find the hiring manager](https://warmada.com/job/cohere-strategic-account-executive-manufacturing-1e48fae7-a9a1-48da-a56e-98fe1d5a6f22?utm_source=github&utm_medium=list&utm_campaign=houston) |
-| [2020 Companies, Inc.](https://warmada.com/companies/2020-companies-inc?utm_source=github&utm_medium=list&utm_campaign=houston) | NECOA Premium Wellness Sales Consultant – Retail | Houston, TX | Nov 15 | [Apply](https://2020companies.wd1.myworkdayjobs.com/External_Careers/job/Houston-TX/NECOA-Premium-Wellness-Sales-Consultant---Retail_REQ_116817) · [Find the hiring manager](https://warmada.com/job/2020-companies-inc-necoa-premium-wellness-sales-consultant-retail-8b081188-0955-43db-9587-e76a433eabc9?utm_source=github&utm_medium=list&utm_campaign=houston) |
 
 ## Customer Success (1)
 
