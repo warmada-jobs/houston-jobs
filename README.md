@@ -1,10 +1,10 @@
 # Houston Jobs
 
-Open roles in Houston: 28 roles at 17 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=houston).** Last updated 2026-12-03.
+Open roles in Houston: 29 roles at 17 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=houston).** Last updated 2026-12-04.
 
-All 28 are listed below. Browse the newest on [warmada.com/jobs/houston](https://warmada.com/jobs/houston?utm_source=github&utm_medium=list&utm_campaign=houston).
+All 29 are listed below. Browse the newest on [warmada.com/jobs/houston](https://warmada.com/jobs/houston?utm_source=github&utm_medium=list&utm_campaign=houston).
 
-**By role:** Software Engineering (1) · Marketing (1) · Sales (6) · Customer Success (1) · Operations (3) · Finance (1) · HR & Recruiting (1) · Legal & Compliance (1) · Other (13)
+**By role:** Software Engineering (1) · Marketing (1) · Sales (5) · Customer Success (1) · Operations (4) · Finance (2) · Legal & Compliance (1) · Other (14)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever and Workday every day and keeps the postings that name a US location. A role is on this list when its posting names Houston. The section comes from keywords in the title, so a role can land in the wrong one. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
@@ -22,16 +22,15 @@ A bad listing? Email hello@warmada.com with the link.
 | --- | --- | --- | --- | --- |
 | [Samsara](https://warmada.com/companies/samsara?utm_source=github&utm_medium=list&utm_campaign=houston) | Sr. Marketing Ops Manager I | Remote - CA; Remote - Chicago; Remote - FL; Remote - Houston; Remote - PA | Nov 25 | [Apply](https://www.samsara.com/company/careers/roles/8411822?gh_jid=8411822) · [Find the hiring manager](https://warmada.com/job/samsara-sr-marketing-ops-manager-i-b00a0357-c39b-4351-ba26-d1e3168c9a4e?utm_source=github&utm_medium=list&utm_campaign=houston) |
 
-## Sales (6)
+## Sales (5)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| [Jerry.ai](https://warmada.com/companies/jerry-ai?utm_source=github&utm_medium=list&utm_campaign=houston) | Insurance Sales Agent (Remote) | Houston, Texas | Dec 3 | [Apply](https://jobs.ashbyhq.com/Jerry.ai/0cb85d1d-1631-42af-85d7-fd9779f6bb5e) · [Find the hiring manager](https://warmada.com/job/jerry-ai-insurance-sales-agent-remote-c3d28dee-efcf-48d6-8dc8-5666ef53ef4e?utm_source=github&utm_medium=list&utm_campaign=houston) |
 | [Verkada](https://warmada.com/companies/verkada?utm_source=github&utm_medium=list&utm_campaign=houston) | Enterprise Account Executive (Houston - Higher Education) | Houston, TX United States | Dec 2 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5309878007) · [Find the hiring manager](https://warmada.com/job/verkada-enterprise-account-executive-houston-higher-education-34c0c267-b7a4-41f1-83cd-9ef0b0c51a51?utm_source=github&utm_medium=list&utm_campaign=houston) |
 | [Talkiatry](https://warmada.com/companies/talkiatry?utm_source=github&utm_medium=list&utm_campaign=houston) | Manager, Provider Partnerships - Houston, TX | Houston, TX | Dec 1 | [Apply](https://jobs.ashbyhq.com/talkiatry/df351fde-b71a-4089-ad30-99b200aa6601) · [Find the hiring manager](https://warmada.com/job/talkiatry-manager-provider-partnerships-houston-tx-fcfee0de-b811-4e72-970f-f4f99d89c623?utm_source=github&utm_medium=list&utm_campaign=houston) |
 | [Cato Networks](https://warmada.com/companies/cato-networks?utm_source=github&utm_medium=list&utm_campaign=houston) | Regional Sales Director, Houston | Texas - Houston | Dec 1 | [Apply](https://www.catonetworks.com/careers/careers-post/5055309101?gh_jid=5055309101) · [Find the hiring manager](https://warmada.com/job/cato-networks-regional-sales-director-houston-9bddf67e-657f-4450-9f41-8e2458798f38?utm_source=github&utm_medium=list&utm_campaign=houston) |
 | [2020 Companies, Inc.](https://warmada.com/companies/2020-companies-inc?utm_source=github&utm_medium=list&utm_campaign=houston) | HP Retail Sales Specialist | Houston, TX | Dec 1 | [Apply](https://2020companies.wd1.myworkdayjobs.com/External_Careers/job/Houston-TX/HP-Retail-Sales-Specialist_REQ_117479) · [Find the hiring manager](https://warmada.com/job/2020-companies-inc-hp-retail-sales-specialist-dfb4862d-10ff-422c-9578-245b3d43d50d?utm_source=github&utm_medium=list&utm_campaign=houston) |
-| [Jerry.ai](https://warmada.com/companies/jerry-ai?utm_source=github&utm_medium=list&utm_campaign=houston) | Insurance Sales Agent (Remote) | Houston, Texas | Nov 26 | [Apply](https://jobs.ashbyhq.com/Jerry.ai/f2ae3410-6d48-4170-ba5d-2fb1d44db175) · [Find the hiring manager](https://warmada.com/job/jerry-ai-insurance-sales-agent-remote-377d9ffa-68b8-40da-b9aa-9c96dba20437?utm_source=github&utm_medium=list&utm_campaign=houston) |
-| [Human Interest](https://warmada.com/companies/human-interest?utm_source=github&utm_medium=list&utm_campaign=houston) | Partner Account Manager, Houston, TX | Houston, Texas | Nov 19 | [Apply](https://job-boards.greenhouse.io/humaninterest/jobs/8400084) · [Find the hiring manager](https://warmada.com/job/human-interest-partner-account-manager-houston-tx-f704762e-f2d9-41e7-9152-269e067e7c6c?utm_source=github&utm_medium=list&utm_campaign=houston) |
 
 ## Customer Success (1)
 
@@ -39,25 +38,21 @@ A bad listing? Email hello@warmada.com with the link.
 | --- | --- | --- | --- | --- |
 | [Samsara](https://warmada.com/companies/samsara?utm_source=github&utm_medium=list&utm_campaign=houston) | Customer Success Adoption Specialist | Remote - CA; Remote - Chicago; Remote - Houston | Nov 20 | [Apply](https://www.samsara.com/company/careers/roles/8400979?gh_jid=8400979) · [Find the hiring manager](https://warmada.com/job/samsara-customer-success-adoption-specialist-ffe3b177-2bf6-4eae-b8fd-51651ecef7af?utm_source=github&utm_medium=list&utm_campaign=houston) |
 
-## Operations (3)
+## Operations (4)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
 | [Roofstock](https://warmada.com/companies/roofstock?utm_source=github&utm_medium=list&utm_campaign=houston) | Director, Revenue Operations | Atlanta, Georgia, United States; Charlotte, North Carolina, United States; Dallas, Texas, United States; Houston, Texas, United States; Las Vegas, Nevada, United States; Oakland, California, United States; Phoenix, Arizona, United States; Tampa, Florida, United States | Dec 2 | [Apply](https://job-boards.greenhouse.io/roofstock/jobs/8966485002) · [Find the hiring manager](https://warmada.com/job/roofstock-director-revenue-operations-8a3e28fd-931d-4e91-8ca0-c8c2836869b9?utm_source=github&utm_medium=list&utm_campaign=houston) |
+| Quaise Energy | Project Manager, Downhole Tools | Houston, TX | Dec 1 | [Apply](https://job-boards.greenhouse.io/quaise/jobs/4529562009) · [Find the hiring manager](https://warmada.com/job/quaise-energy-project-manager-downhole-tools-67cfde27-8886-4817-b59d-dd06547f1876?utm_source=github&utm_medium=list&utm_campaign=houston) |
 | [DLR Group](https://warmada.com/companies/dlr-group?utm_source=github&utm_medium=list&utm_campaign=houston) | Project Manager, Data Center Design | Atlanta, Georgia, United States; Austin, Texas, United States; Boston, Massachusetts, United States; Charlotte, North Carolina, United States; Chicago, Illinois, United States; Cleveland, Ohio, United States; Columbus, Ohio, United States; Dallas, Texas, United States; Denver, Colorado, United States; Des Moines, Iowa, United States; Detroit, Michigan, United States; Dubai, Dubai, United Arab Emirates; Durham, North Carolina, United States; Fort Worth, Texas, United States; Houston, Texas, United States; Las Vegas, Nevada, United States; Lincoln, Nebraska, United States; Los Angeles, California, United States; Minneapolis, Minnesota, United States; Nashville, Tennessee, United States; New York, New York, United States; Omaha, Nebraska, United States; Orlando, Florida, United States; Overland Park, Kansas, United States; Phoenix, Arizona, United States; Portland, Oregon, United States; Riverside, California, United States; Sacramento, California, United States; San Diego, California, United States; San Francisco, California, United States; Seattle, Washington, United States; Sonoma, California, United States; Washington, D.C.; West Palm Beach, Florida, United States | Nov 29 | [Apply](https://job-boards.greenhouse.io/dlrgroup/jobs/5489316008) · [Find the hiring manager](https://warmada.com/job/dlr-group-project-manager-data-center-design-aac0ff7d-5014-486d-ab1b-8341641dad97?utm_source=github&utm_medium=list&utm_campaign=houston) |
 | [DLR Group](https://warmada.com/companies/dlr-group?utm_source=github&utm_medium=list&utm_campaign=houston) | Project Manager | Austin, Texas, United States; Dallas, Texas, United States; Fort Worth, Texas, United States; Houston, Texas, United States | Nov 20 | [Apply](https://job-boards.greenhouse.io/dlrgroup/jobs/5446174008) · [Find the hiring manager](https://warmada.com/job/dlr-group-project-manager-67bd2025-e6a2-4d38-82b5-cd545da72b84?utm_source=github&utm_medium=list&utm_campaign=houston) |
 
-## Finance (1)
+## Finance (2)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| [Roofstock](https://warmada.com/companies/roofstock?utm_source=github&utm_medium=list&utm_campaign=houston) | Financial Analyst | Atlanta, Georgia, United States; Charlotte, North Carolina, United States; Dallas, Texas, United States; Houston, Texas, United States; Las Vegas, Nevada, United States; Phoenix, Arizona, United States; Tampa, Florida, United States | Dec 3 | [Apply](https://job-boards.greenhouse.io/roofstock/jobs/8969973002) · [Find the hiring manager](https://warmada.com/job/roofstock-financial-analyst-c28c68dc-6145-4fe1-b394-f08e7aa435ce?utm_source=github&utm_medium=list&utm_campaign=houston) |
 | [Ownwell](https://warmada.com/companies/ownwell?utm_source=github&utm_medium=list&utm_campaign=houston) | Commercial Property Tax Consultant- Houston | Houston, TX | Nov 24 | [Apply](https://job-boards.greenhouse.io/ownwell/jobs/4732107006) · [Find the hiring manager](https://warmada.com/job/ownwell-commercial-property-tax-consultant-houston-f97dd36b-c3b3-4cbb-a0f9-5c8c15e8708f?utm_source=github&utm_medium=list&utm_campaign=houston) |
-
-## HR & Recruiting (1)
-
-| Company | Role | Location | Posted | Links |
-| --- | --- | --- | --- | --- |
-| [Mariana Minerals](https://warmada.com/companies/mariana-minerals?utm_source=github&utm_medium=list&utm_campaign=houston) | Recruiting Coordinator | Houston, TX | Dec 2 | [Apply](https://jobs.ashbyhq.com/marianaminerals/a391e5be-92f7-43cd-86bb-ebbf9a05de98) · [Find the hiring manager](https://warmada.com/job/mariana-minerals-recruiting-coordinator-92a8379d-5aba-4698-8bb1-a00fb0d835e7?utm_source=github&utm_medium=list&utm_campaign=houston) |
 
 ## Legal & Compliance (1)
 
@@ -65,10 +60,12 @@ A bad listing? Email hello@warmada.com with the link.
 | --- | --- | --- | --- | --- |
 | [Lyft](https://warmada.com/companies/lyft?utm_source=github&utm_medium=list&utm_campaign=houston) | Counsel, Corporate M&amp;A | Dallas, TX; Houston, TX | Dec 1 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8966035002?gh_jid=8966035002) · [Find the hiring manager](https://warmada.com/job/lyft-counsel-corporate-m-and-a-e8b5ae6c-5fcd-4597-96a2-26296baff1e5?utm_source=github&utm_medium=list&utm_campaign=houston) |
 
-## Other (13)
+## Other (14)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| [EquipmentShare](https://warmada.com/companies/equipmentshare?utm_source=github&utm_medium=list&utm_campaign=houston) | Driver | Houston, TX (Vehicle Solutions) | Dec 3 | [Apply](https://www.equipmentshare.com/careers/openings/?gh_jid=8442226) · [Find the hiring manager](https://warmada.com/job/equipmentshare-driver-b4e4ff4f-60e4-4abe-8279-dba60946ebe7?utm_source=github&utm_medium=list&utm_campaign=houston) |
+| [Rothy's](https://warmada.com/companies/rothy-s?utm_source=github&utm_medium=list&utm_campaign=houston) | Full-Time Keyholder - Houston Galleria | Houston, TX | Dec 3 | [Apply](https://jobs.ashbyhq.com/Rothys/7bc3721a-323c-407b-8edd-9cee9187ec3e) · [Find the hiring manager](https://warmada.com/job/rothy-s-full-time-keyholder-houston-galleria-1297e567-1e3c-43ac-bc0c-81c70f3e1506?utm_source=github&utm_medium=list&utm_campaign=houston) |
 | [Rothy's](https://warmada.com/companies/rothy-s?utm_source=github&utm_medium=list&utm_campaign=houston) | Part-Time Retail Ambassador - Houston Galleria | Houston, TX | Dec 1 | [Apply](https://jobs.ashbyhq.com/Rothys/a88b9f56-72dd-4465-8339-2de6ddc7d1bc) · [Find the hiring manager](https://warmada.com/job/rothy-s-part-time-retail-ambassador-houston-galleria-e10c6b8f-8234-4a8c-993c-6cb9db250c67?utm_source=github&utm_medium=list&utm_campaign=houston) |
 | [Guidepost Montessori](https://warmada.com/companies/guidepost-montessori?utm_source=github&utm_medium=list&utm_campaign=houston) | Part-Time Substitute Teacher | Houston, Texas | Dec 1 | [Apply](https://job-boards.greenhouse.io/guidepostmontessori/jobs/8434815) · [Find the hiring manager](https://warmada.com/job/guidepost-montessori-part-time-substitute-teacher-6bb0033a-5fab-4472-afce-d14845e4750e?utm_source=github&utm_medium=list&utm_campaign=houston) |
 | [Natera](https://warmada.com/companies/natera?utm_source=github&utm_medium=list&utm_campaign=houston) | Associate Clinical Oncology Specialist | Houston, TX | Dec 1 | [Apply](https://job-boards.greenhouse.io/natera/jobs/6274285004) · [Find the hiring manager](https://warmada.com/job/natera-associate-clinical-oncology-specialist-c2ffa419-d38d-4410-870a-38fea0230774?utm_source=github&utm_medium=list&utm_campaign=houston) |
@@ -81,4 +78,3 @@ A bad listing? Email hello@warmada.com with the link.
 | [EOS](https://warmada.com/companies/eos?utm_source=github&utm_medium=list&utm_campaign=houston) | Travel Fiber Optical Repair Technician | Atlanta, Georgia, United States; Austin, Texas, United States; Charlotte, North Carolina, United States; Columbus, Ohio, United States; Dallas, Texas, United States; Houston, Texas, United States; Los Angeles, California, United States; New York, New York, United States; Omaha, Nebraska, United States; Raleigh, North Carolina, United States; Remote - USA | Nov 24 | [Apply](https://eosits.com/company/careers/?gh_jid=8960055002) · [Find the hiring manager](https://warmada.com/job/eos-travel-fiber-optical-repair-technician-aea1af0a-fbb5-4040-96e9-357b01b9feed?utm_source=github&utm_medium=list&utm_campaign=houston) |
 | [Rothy's](https://warmada.com/companies/rothy-s?utm_source=github&utm_medium=list&utm_campaign=houston) | Part-Time Keyholder - Houston Galleria | Houston, TX | Nov 21 | [Apply](https://jobs.ashbyhq.com/Rothys/839e60eb-6962-4c1b-9a4a-d21c7290b180) · [Find the hiring manager](https://warmada.com/job/rothy-s-part-time-keyholder-houston-galleria-478c6cb5-967e-4451-8e83-9643a72b4643?utm_source=github&utm_medium=list&utm_campaign=houston) |
 | [Jerry.ai](https://warmada.com/companies/jerry-ai?utm_source=github&utm_medium=list&utm_campaign=houston) | Insurance Services Team Lead (Remote) | Houston, Texas | Nov 20 | [Apply](https://jobs.ashbyhq.com/Jerry.ai/3bb5c046-a4ad-46f4-9737-ca3859621ef6) · [Find the hiring manager](https://warmada.com/job/jerry-ai-insurance-services-team-lead-remote-8ac3ecda-3d13-4cca-88b2-03ff83bcf163?utm_source=github&utm_medium=list&utm_campaign=houston) |
-| [EquipmentShare](https://warmada.com/companies/equipmentshare?utm_source=github&utm_medium=list&utm_campaign=houston) | Field Technician (Mechanic) (Pump, Power &amp; HVAC) | Houston, TX (Advanced Solutions) | Nov 19 | [Apply](https://www.equipmentshare.com/careers/openings/?gh_jid=8402813) · [Find the hiring manager](https://warmada.com/job/equipmentshare-field-technician-mechanic-pump-power-and-hvac-b0f758d6-0955-439f-bdb1-aa1a819fa1a7?utm_source=github&utm_medium=list&utm_campaign=houston) |
