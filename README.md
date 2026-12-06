@@ -1,10 +1,10 @@
 # Houston Jobs
 
-Open roles in Houston: 28 roles at 18 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=houston).** Last updated 2026-12-05.
+Open roles in Houston: 27 roles at 18 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=houston).** Last updated 2026-12-06.
 
-All 28 are listed below. Browse the newest on [warmada.com/jobs/houston](https://warmada.com/jobs/houston?utm_source=github&utm_medium=list&utm_campaign=houston).
+All 27 are listed below. Browse the newest on [warmada.com/jobs/houston](https://warmada.com/jobs/houston?utm_source=github&utm_medium=list&utm_campaign=houston).
 
-**By role:** Software Engineering (1) · Marketing (1) · Sales (5) · Operations (3) · Finance (2) · Legal & Compliance (1) · Other (15)
+**By role:** Software Engineering (1) · Marketing (1) · Sales (5) · Operations (3) · Finance (2) · Legal & Compliance (1) · Other (14)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever and Workday every day and keeps the postings that name a US location. A role is on this list when its posting names Houston. The section comes from keywords in the title, so a role can land in the wrong one. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
@@ -53,7 +53,7 @@ A bad listing? Email hello@warmada.com with the link.
 | --- | --- | --- | --- | --- |
 | [Lyft](https://warmada.com/companies/lyft?utm_source=github&utm_medium=list&utm_campaign=houston) | Counsel, Corporate M&amp;A | Dallas, TX; Houston, TX | Dec 1 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8966035002?gh_jid=8966035002) · [Find the hiring manager](https://warmada.com/job/lyft-counsel-corporate-m-and-a-e8b5ae6c-5fcd-4597-96a2-26296baff1e5?utm_source=github&utm_medium=list&utm_campaign=houston) |
 
-## Other (15)
+## Other (14)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -71,4 +71,3 @@ A bad listing? Email hello@warmada.com with the link.
 | [DLR Group](https://warmada.com/companies/dlr-group?utm_source=github&utm_medium=list&utm_campaign=houston) | Planning Leader, Cultural + Performing Arts | Austin, Texas, United States; Dallas, Texas, United States; Houston, Texas, United States; Los Angeles, California, United States; New York, New York, United States; Orlando, Florida, United States | Nov 25 | [Apply](https://job-boards.greenhouse.io/dlrgroup/jobs/5494757008) · [Find the hiring manager](https://warmada.com/job/dlr-group-planning-leader-cultural-performing-arts-01fc41ee-3bf3-4b3d-84f4-07db160f9718?utm_source=github&utm_medium=list&utm_campaign=houston) |
 | [EquipmentShare](https://warmada.com/companies/equipmentshare?utm_source=github&utm_medium=list&utm_campaign=houston) | Regional Manager - Tool Trailers | Houston, TX | Nov 24 | [Apply](https://www.equipmentshare.com/careers/openings/?gh_jid=8412660) · [Find the hiring manager](https://warmada.com/job/equipmentshare-regional-manager-tool-trailers-096e6f39-c47c-4472-a3ab-7121dbb5d84b?utm_source=github&utm_medium=list&utm_campaign=houston) |
 | [EOS](https://warmada.com/companies/eos?utm_source=github&utm_medium=list&utm_campaign=houston) | Travel Fiber Optical Repair Technician | Atlanta, Georgia, United States; Austin, Texas, United States; Charlotte, North Carolina, United States; Columbus, Ohio, United States; Dallas, Texas, United States; Houston, Texas, United States; Los Angeles, California, United States; New York, New York, United States; Omaha, Nebraska, United States; Raleigh, North Carolina, United States; Remote - USA | Nov 24 | [Apply](https://eosits.com/company/careers/?gh_jid=8960055002) · [Find the hiring manager](https://warmada.com/job/eos-travel-fiber-optical-repair-technician-aea1af0a-fbb5-4040-96e9-357b01b9feed?utm_source=github&utm_medium=list&utm_campaign=houston) |
-| [Rothy's](https://warmada.com/companies/rothy-s?utm_source=github&utm_medium=list&utm_campaign=houston) | Part-Time Keyholder - Houston Galleria | Houston, TX | Nov 21 | [Apply](https://jobs.ashbyhq.com/Rothys/839e60eb-6962-4c1b-9a4a-d21c7290b180) · [Find the hiring manager](https://warmada.com/job/rothy-s-part-time-keyholder-houston-galleria-478c6cb5-967e-4451-8e83-9643a72b4643?utm_source=github&utm_medium=list&utm_campaign=houston) |
