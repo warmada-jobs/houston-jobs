@@ -1,12 +1,12 @@
 # Houston Jobs
 
-Open roles in Houston: 27 roles at 18 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=houston).** Last updated 2026-12-06.
+Open roles in Houston: 29 roles at 18 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=houston).** Last updated 2026-12-07.
 
-All 27 are listed below. Browse the newest on [warmada.com/jobs/houston](https://warmada.com/jobs/houston?utm_source=github&utm_medium=list&utm_campaign=houston).
+All 29 are listed below. Browse the newest on [warmada.com/jobs/houston](https://warmada.com/jobs/houston?utm_source=github&utm_medium=list&utm_campaign=houston).
 
-**By role:** Software Engineering (1) · Marketing (1) · Sales (5) · Operations (3) · Finance (2) · Legal & Compliance (1) · Other (14)
+**By role:** Software Engineering (1) · Marketing (1) · Sales (6) · Operations (3) · Finance (2) · Legal & Compliance (1) · Other (15)
 
-**How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever and Workday every day and keeps the postings that name a US location. A role is on this list when its posting names Houston. The section comes from keywords in the title, so a role can land in the wrong one. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
+**How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever, Workday and Eightfold every day and keeps the postings that name a US location. A role is on this list when its posting names Houston. The section comes from keywords in the title, so a role can land in the wrong one. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
 A bad listing? Email hello@warmada.com with the link.
 
@@ -22,10 +22,11 @@ A bad listing? Email hello@warmada.com with the link.
 | --- | --- | --- | --- | --- |
 | [Samsara](https://warmada.com/companies/samsara?utm_source=github&utm_medium=list&utm_campaign=houston) | Sr. Marketing Ops Manager I | Remote - CA; Remote - Chicago; Remote - FL; Remote - Houston; Remote - PA | Nov 25 | [Apply](https://www.samsara.com/company/careers/roles/8411822?gh_jid=8411822) · [Find the hiring manager](https://warmada.com/job/samsara-sr-marketing-ops-manager-i-b00a0357-c39b-4351-ba26-d1e3168c9a4e?utm_source=github&utm_medium=list&utm_campaign=houston) |
 
-## Sales (5)
+## Sales (6)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| [2020 Companies, Inc.](https://warmada.com/companies/2020-companies-inc?utm_source=github&utm_medium=list&utm_campaign=houston) | Starlink Field Sales Rep | Houston, TX | Dec 7 | [Apply](https://2020companies.wd1.myworkdayjobs.com/External_Careers/job/Houston-TX/Starlink-Field-Sales-Rep_REQ_117622-1) · [Find the hiring manager](https://warmada.com/job/2020-companies-inc-starlink-field-sales-rep-bc64c3f4-ad61-4f5f-8088-89d13d615ce0?utm_source=github&utm_medium=list&utm_campaign=houston) |
 | [Jerry.ai](https://warmada.com/companies/jerry-ai?utm_source=github&utm_medium=list&utm_campaign=houston) | Insurance Sales Agent (Remote) | Houston, Texas | Dec 3 | [Apply](https://jobs.ashbyhq.com/Jerry.ai/0cb85d1d-1631-42af-85d7-fd9779f6bb5e) · [Find the hiring manager](https://warmada.com/job/jerry-ai-insurance-sales-agent-remote-c3d28dee-efcf-48d6-8dc8-5666ef53ef4e?utm_source=github&utm_medium=list&utm_campaign=houston) |
 | [Verkada](https://warmada.com/companies/verkada?utm_source=github&utm_medium=list&utm_campaign=houston) | Enterprise Account Executive (Houston - Higher Education) | Houston, TX United States | Dec 2 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5309878007) · [Find the hiring manager](https://warmada.com/job/verkada-enterprise-account-executive-houston-higher-education-34c0c267-b7a4-41f1-83cd-9ef0b0c51a51?utm_source=github&utm_medium=list&utm_campaign=houston) |
 | [Talkiatry](https://warmada.com/companies/talkiatry?utm_source=github&utm_medium=list&utm_campaign=houston) | Manager, Provider Partnerships - Houston, TX | Houston, TX | Dec 1 | [Apply](https://jobs.ashbyhq.com/talkiatry/df351fde-b71a-4089-ad30-99b200aa6601) · [Find the hiring manager](https://warmada.com/job/talkiatry-manager-provider-partnerships-houston-tx-fcfee0de-b811-4e72-970f-f4f99d89c623?utm_source=github&utm_medium=list&utm_campaign=houston) |
@@ -53,10 +54,11 @@ A bad listing? Email hello@warmada.com with the link.
 | --- | --- | --- | --- | --- |
 | [Lyft](https://warmada.com/companies/lyft?utm_source=github&utm_medium=list&utm_campaign=houston) | Counsel, Corporate M&amp;A | Dallas, TX; Houston, TX | Dec 1 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8966035002?gh_jid=8966035002) · [Find the hiring manager](https://warmada.com/job/lyft-counsel-corporate-m-and-a-e8b5ae6c-5fcd-4597-96a2-26296baff1e5?utm_source=github&utm_medium=list&utm_campaign=houston) |
 
-## Other (14)
+## Other (15)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| [CannonDesign](https://warmada.com/companies/cannondesign?utm_source=github&utm_medium=list&utm_campaign=houston) | Office Practice Leader I | Houston, TX | Dec 6 | [Apply](http://www.cannondesign.com/careers/?gh_jid=8973789002) · [Find the hiring manager](https://warmada.com/job/cannondesign-office-practice-leader-i-bab04cc1-880b-4f70-a931-b4967e90efa2?utm_source=github&utm_medium=list&utm_campaign=houston) |
 | [EquipmentShare](https://warmada.com/companies/equipmentshare?utm_source=github&utm_medium=list&utm_campaign=houston) | Rental Coordinator | Houston, TX (Vehicle Solutions) | Dec 4 | [Apply](https://www.equipmentshare.com/careers/openings/?gh_jid=8448431) · [Find the hiring manager](https://warmada.com/job/equipmentshare-rental-coordinator-2b9b60ea-1f80-4a66-942f-fe67705d8cd6?utm_source=github&utm_medium=list&utm_campaign=houston) |
 | [CannonDesign](https://warmada.com/companies/cannondesign?utm_source=github&utm_medium=list&utm_campaign=houston) | Project Design Technologist | Bentonville, AR; Houston, TX; United States - Remote | Dec 4 | [Apply](http://www.cannondesign.com/careers/?gh_jid=8969269002) · [Find the hiring manager](https://warmada.com/job/cannondesign-project-design-technologist-46edc696-2534-4151-b0e6-6667fd35d112?utm_source=github&utm_medium=list&utm_campaign=houston) |
 | [CannonDesign](https://warmada.com/companies/cannondesign?utm_source=github&utm_medium=list&utm_campaign=houston) | Technology Student Intern | Houston, TX | Dec 4 | [Apply](http://www.cannondesign.com/careers/?gh_jid=8972358002) · [Find the hiring manager](https://warmada.com/job/cannondesign-technology-student-intern-47ec25fd-580b-4df5-a262-80f1ac49c46b?utm_source=github&utm_medium=list&utm_campaign=houston) |
