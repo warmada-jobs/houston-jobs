@@ -1,10 +1,10 @@
 # Houston Jobs
 
-Open roles in Houston: 103 roles at 47 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=houston).** Last updated 2026-12-27.
+Open roles in Houston: 99 roles at 44 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=houston).** Last updated 2026-12-28.
 
-All 103 are listed below. Browse the newest on [warmada.com/jobs/houston](https://warmada.com/jobs/houston?utm_source=github&utm_medium=list&utm_campaign=houston).
+All 99 are listed below. Browse the newest on [warmada.com/jobs/houston](https://warmada.com/jobs/houston?utm_source=github&utm_medium=list&utm_campaign=houston).
 
-**By role:** Software Engineering (4) · Hardware Engineering (6) · Product Management (1) · Design (2) · Marketing (4) · Sales (17) · Customer Success (1) · Operations (8) · Finance (8) · HR & Recruiting (4) · Legal & Compliance (2) · Banking & Investment (4) · Consulting (2) · Accounting & Actuarial (1) · Healthcare (1) · Education (2) · Other (36)
+**By role:** Software Engineering (4) · Hardware Engineering (5) · Product Management (1) · Design (2) · Marketing (4) · Sales (16) · Customer Success (1) · Operations (8) · Finance (8) · HR & Recruiting (3) · Legal & Compliance (2) · Banking & Investment (4) · Consulting (2) · Accounting & Actuarial (1) · Healthcare (1) · Education (3) · Other (34)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever, Workday, SuccessFactors, Recruitee, Gem, Breezy, Teamtailor and Rippling every day and keeps the postings that name a US location. A role is on this list when its posting names Houston. The section comes from keywords in the title, so a role can land in the wrong one. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
@@ -19,7 +19,7 @@ A bad listing? Email hello@warmada.com with the link.
 | Qumulo | Senior Systems Engineer (Texas) - Hybrid Cloud Storage | Dallas, Texas, United States; Houston, Texas, United States | Dec 18 | [Apply](https://jobs.ashbyhq.com/qumulo/2c87ea37-cffb-48c7-91dc-e881de09ea3c) · [Find the hiring manager](https://warmada.com/job/qumulo-senior-systems-engineer-texas-hybrid-cloud-storage-cb3810b0-1998-490b-9185-b9659e162919?utm_source=github&utm_medium=list&utm_campaign=houston) |
 | [GE Vernova](https://warmada.com/companies/ge-vernova?utm_source=github&utm_medium=list&utm_campaign=houston) | GE Vernova Aero Product Definition Engineer | Houston | Dec 15 | [Apply](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Houston/GE-Vernova-Aero-Product-Definition-Engineer_R5058892-2) · [Find the hiring manager](https://warmada.com/job/ge-vernova-ge-vernova-aero-product-definition-engineer-12a33d55-64a3-4d7d-8061-f4e3f9ad0a30?utm_source=github&utm_medium=list&utm_campaign=houston) |
 
-## Hardware Engineering (6)
+## Hardware Engineering (5)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -27,7 +27,6 @@ A bad listing? Email hello@warmada.com with the link.
 | [DLR Group](https://warmada.com/companies/dlr-group?utm_source=github&utm_medium=list&utm_campaign=houston) | Senior Civil Engineer – Renewable Energy &amp; Power Delivery Infrastructure | Austin, Texas, United States; Dallas, Texas, United States; Fort Worth, Texas, United States; Houston, Texas, United States | Dec 18 | [Apply](https://job-boards.greenhouse.io/dlrgroup/jobs/5367897008) · [Find the hiring manager](https://warmada.com/job/dlr-group-senior-civil-engineer-renewable-energy-and-power-delivery-infrastructu-38473252-ca87-4461-94ed-e53975c83665?utm_source=github&utm_medium=list&utm_campaign=houston) |
 | [GE Vernova](https://warmada.com/companies/ge-vernova?utm_source=github&utm_medium=list&utm_campaign=houston) | Manufacturing Engineer | Houston | Dec 17 | [Apply](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Houston/Manufacturing-Engineer_R5061209-2) · [Find the hiring manager](https://warmada.com/job/ge-vernova-manufacturing-engineer-2925e22a-728a-45ab-b302-c16d9e67e94a?utm_source=github&utm_medium=list&utm_campaign=houston) |
 | [Mariana Minerals](https://warmada.com/companies/mariana-minerals?utm_source=github&utm_medium=list&utm_campaign=houston) | Mechanical Engineer | Houston, TX | Dec 16 | [Apply](https://jobs.ashbyhq.com/marianaminerals/c59fd9e0-27b9-4125-bcfc-40569938359e) · [Find the hiring manager](https://warmada.com/job/mariana-minerals-mechanical-engineer-97d3772a-2d6c-429a-888b-4c350c943fee?utm_source=github&utm_medium=list&utm_campaign=houston) |
-| [GE Vernova](https://warmada.com/companies/ge-vernova?utm_source=github&utm_medium=list&utm_campaign=houston) | Test Engineer 2nd shift | Houston | Dec 15 | [Apply](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Houston/Test-Engineer-2nd-shift_R5058676-2) · [Find the hiring manager](https://warmada.com/job/ge-vernova-test-engineer-2nd-shift-84e3aebd-894a-4832-a303-c682b7aaa246?utm_source=github&utm_medium=list&utm_campaign=houston) |
 | [X-energy](https://warmada.com/companies/x-energy?utm_source=github&utm_medium=list&utm_campaign=houston) | Senior Instrumentation and Controls Engineer | Houston, TX | Dec 15 | [Apply](https://xenergy.wd5.myworkdayjobs.com/X-energyUS/job/Houston-TX/Senior-Instrumentation-and-Controls-Engineer_R101427-1) · [Find the hiring manager](https://warmada.com/job/x-energy-senior-instrumentation-and-controls-engineer-ed4cb70c-f99b-4154-b5fc-59f933eda41e?utm_source=github&utm_medium=list&utm_campaign=houston) |
 
 ## Product Management (1)
@@ -52,7 +51,7 @@ A bad listing? Email hello@warmada.com with the link.
 | [Jerry.ai](https://warmada.com/companies/jerry-ai?utm_source=github&utm_medium=list&utm_campaign=houston) | Growth Copywriter | Remote; Chicago, Illinois; Toronto, Ontario; Boston, Massachusetts; Houston, Texas; Atlanta, Georgia; Austin, Texas; New York, New York; Palo Alto, California; Los Angeles, California | Dec 24 | [Apply](https://jobs.ashbyhq.com/Jerry.ai/cedec66c-d47f-4cef-8fd5-40ec8d5b4ed4) · [Find the hiring manager](https://warmada.com/job/jerry-ai-growth-copywriter-40ffbbcb-b53e-4121-bae2-c9ab2a07ec6d?utm_source=github&utm_medium=list&utm_campaign=houston) |
 | [Jerry.ai](https://warmada.com/companies/jerry-ai?utm_source=github&utm_medium=list&utm_campaign=houston) | Conversion Copywriter, Growth | Remote; Chicago, Illinois; Toronto, Ontario; Boston, Massachusetts; Houston, Texas; Atlanta, Georgia; Austin, Texas; New York, New York; Palo Alto, California; Los Angeles, California | Dec 24 | [Apply](https://jobs.ashbyhq.com/Jerry.ai/5b61d775-0bea-4f5c-b92d-ebb56235ed0e) · [Find the hiring manager](https://warmada.com/job/jerry-ai-conversion-copywriter-growth-0fbbba26-795d-4b54-96b7-fa4788c3d2f0?utm_source=github&utm_medium=list&utm_campaign=houston) |
 
-## Sales (17)
+## Sales (16)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -72,7 +71,6 @@ A bad listing? Email hello@warmada.com with the link.
 | ResQ | Field Sales Representative | Houston, Texas | Dec 15 | [Apply](https://jobs.ashbyhq.com/resq/e54f32fb-bda6-4266-9553-6b5c6e160fab) · [Find the hiring manager](https://warmada.com/job/resq-field-sales-representative-4568cb68-4680-4c01-b8f3-ab491f859b26?utm_source=github&utm_medium=list&utm_campaign=houston) |
 | [Toast](https://warmada.com/companies/toast?utm_source=github&utm_medium=list&utm_campaign=houston) | Customer Growth Sales Account Executive - Houston, TX | Houston, TX | Dec 15 | [Apply](https://careers.toasttab.com/jobs?gh_jid=8487555) · [Find the hiring manager](https://warmada.com/job/toast-customer-growth-sales-account-executive-houston-tx-1c8b7e15-b7be-4743-86c5-2e7c219a35ed?utm_source=github&utm_medium=list&utm_campaign=houston) |
 | [Toast](https://warmada.com/companies/toast?utm_source=github&utm_medium=list&utm_campaign=houston) | Bilingual Strategic Cuisines Account Executive (Spanish) - East Houston, TX | Houston, TX | Dec 14 | [Apply](https://careers.toasttab.com/jobs?gh_jid=8486239) · [Find the hiring manager](https://warmada.com/job/toast-bilingual-strategic-cuisines-account-executive-spanish-east-houston-tx-87333818-6008-479d-beac-da6a6ba92043?utm_source=github&utm_medium=list&utm_campaign=houston) |
-| [SpotOn](https://warmada.com/companies/spoton?utm_source=github&utm_medium=list&utm_campaign=houston) | Territory Sales Representative / Restaurant Specialist - Houston, TX | Houston, TX | Dec 14 | [Apply](https://jobs.ashbyhq.com/spoton/e8ae9720-da93-49cf-97d5-d9c6207144da) · [Find the hiring manager](https://warmada.com/job/spoton-territory-sales-representative-restaurant-specialist-houston-tx-b8363d3f-fbd9-48e6-bb81-16d7a9ea96e6?utm_source=github&utm_medium=list&utm_campaign=houston) |
 
 ## Customer Success (1)
 
@@ -106,14 +104,13 @@ A bad listing? Email hello@warmada.com with the link.
 | [Cherry Bekaert](https://warmada.com/companies/cherry-bekaert?utm_source=github&utm_medium=list&utm_campaign=houston) | Audit Partner - Houston | Houston, TX | Dec 16 | [Apply](https://cbh.wd12.myworkdayjobs.com/CherryBekaert/job/Houston-TX/Audit-Partner---Houston_JR101521-1) · [Find the hiring manager](https://warmada.com/job/cherry-bekaert-audit-partner-houston-2b07e76c-d21c-47c0-ae28-84c616cac300?utm_source=github&utm_medium=list&utm_campaign=houston) |
 | [Tokio Marine HCC](https://warmada.com/companies/tokio-marine-hcc?utm_source=github&utm_medium=list&utm_campaign=houston) | Enterprise Risk Analyst | Texas - Houston (Corporate Office) | Dec 16 | [Apply](https://tmhcc.wd108.myworkdayjobs.com/External/job/Texas---Houston-Corporate-Office/Enterprise-Risk-Analyst_2026-1188-1) · [Find the hiring manager](https://warmada.com/job/tokio-marine-hcc-enterprise-risk-analyst-c46fa0ce-bec8-48aa-9c8a-bcacda0cedea?utm_source=github&utm_medium=list&utm_campaign=houston) |
 
-## HR & Recruiting (4)
+## HR & Recruiting (3)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
 | [Jerry.ai](https://warmada.com/companies/jerry-ai?utm_source=github&utm_medium=list&utm_campaign=houston) | HR Generalist | Palo Alto, California; Chicago, Illinois; Toronto, Ontario; Boston, Massachusetts; Houston, Texas; Atlanta, Georgia; Austin, Texas; New York, New York | Dec 24 | [Apply](https://jobs.ashbyhq.com/Jerry.ai/52e80e97-9831-4a8f-bf49-eb59c5fc52c6) · [Find the hiring manager](https://warmada.com/job/jerry-ai-hr-generalist-62cdea2e-f597-47c7-9340-87c4a0fc4e3c?utm_source=github&utm_medium=list&utm_campaign=houston) |
 | [Tokio Marine HCC](https://warmada.com/companies/tokio-marine-hcc?utm_source=github&utm_medium=list&utm_campaign=houston) | HR Director - Corporate | Texas - Houston (Corporate Office) | Dec 19 | [Apply](https://tmhcc.wd108.myworkdayjobs.com/External/job/Texas---Houston-Corporate-Office/HR-Director---Corporate_2026-1200-1) · [Find the hiring manager](https://warmada.com/job/tokio-marine-hcc-hr-director-corporate-7ee7883f-7718-484f-8bcf-aa5634b7c850?utm_source=github&utm_medium=list&utm_campaign=houston) |
 | [Samsara](https://warmada.com/companies/samsara?utm_source=github&utm_medium=list&utm_campaign=houston) | Technical Recruiter | Remote - CA; Remote - Chicago; Remote - Houston | Dec 17 | [Apply](https://www.samsara.com/company/careers/roles/8486458?gh_jid=8486458) · [Find the hiring manager](https://warmada.com/job/samsara-technical-recruiter-54a91d67-6d1b-4f70-b3a2-45d40ba2b946?utm_source=github&utm_medium=list&utm_campaign=houston) |
-| [Fervo Energy](https://warmada.com/companies/fervo-energy?utm_source=github&utm_medium=list&utm_campaign=houston) | Recruiter | Houston, TX | Dec 14 | [Apply](https://job-boards.greenhouse.io/fervoenergy/jobs/4546161009) · [Find the hiring manager](https://warmada.com/job/fervo-energy-recruiter-fa806df1-7845-4e0d-8104-ed8b6efde4ba?utm_source=github&utm_medium=list&utm_campaign=houston) |
 
 ## Legal & Compliance (2)
 
@@ -150,14 +147,15 @@ A bad listing? Email hello@warmada.com with the link.
 | --- | --- | --- | --- | --- |
 | [Centrum Health](https://warmada.com/companies/centrum-health?utm_source=github&utm_medium=list&utm_campaign=houston) | Medical Assistant | Houston, Texas, United States | Dec 15 | [Apply](https://job-boards.greenhouse.io/centrumhealth/jobs/6221685004) · [Find the hiring manager](https://warmada.com/job/centrum-health-medical-assistant-98d972b2-9695-4d61-97fb-d98e3f934292?utm_source=github&utm_medium=list&utm_campaign=houston) |
 
-## Education (2)
+## Education (3)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| [Guidepost Montessori](https://warmada.com/companies/guidepost-montessori?utm_source=github&utm_medium=list&utm_campaign=houston) | Substitute Teacher | Houston, Texas | Dec 16 | [Apply](https://job-boards.greenhouse.io/guidepostmontessori/jobs/8496397) · [Find the hiring manager](https://warmada.com/job/guidepost-montessori-substitute-teacher-384ff922-3f8a-4136-a71e-62741df42251?utm_source=github&utm_medium=list&utm_campaign=houston) |
 | [Guidepost Montessori](https://warmada.com/companies/guidepost-montessori?utm_source=github&utm_medium=list&utm_campaign=houston) | Part-Time Substitute Teacher | Houston, Texas | Dec 16 | [Apply](https://job-boards.greenhouse.io/guidepostmontessori/jobs/8496396) · [Find the hiring manager](https://warmada.com/job/guidepost-montessori-part-time-substitute-teacher-fd4a33db-2915-47fc-866a-30841b080a21?utm_source=github&utm_medium=list&utm_campaign=houston) |
 | [GE Vernova](https://warmada.com/companies/ge-vernova?utm_source=github&utm_medium=list&utm_campaign=houston) | Generator Specialist Instructor | Houston | Dec 16 | [Apply](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Houston/Generator-Specialist-Instructor_26-2886-1) · [Find the hiring manager](https://warmada.com/job/ge-vernova-generator-specialist-instructor-fa81b75a-894f-4fe5-b6ac-3ff3bb1cb5da?utm_source=github&utm_medium=list&utm_campaign=houston) |
 
-## Other (36)
+## Other (34)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -195,5 +193,3 @@ A bad listing? Email hello@warmada.com with the link.
 | [GE Vernova](https://warmada.com/companies/ge-vernova?utm_source=github&utm_medium=list&utm_campaign=houston) | Lead Services Specialist-1 | Houston | Dec 15 | [Apply](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Houston/Lead-Services-Specialist-1_R5059551-1) · [Find the hiring manager](https://warmada.com/job/ge-vernova-lead-services-specialist-1-3d0cb382-f68e-44ef-b07c-2724f36bc5f2?utm_source=github&utm_medium=list&utm_campaign=houston) |
 | [BP](https://warmada.com/companies/bp?utm_source=github&utm_medium=list&utm_campaign=houston) | Project Controls Lead | United States of America - Texas - Houston | Dec 15 | [Apply](https://bpinternational.wd3.myworkdayjobs.com/bpCareers/job/United-States-of-America---Texas---Houston/Project-Controls-Lead_RQ118907-1) · [Find the hiring manager](https://warmada.com/job/bp-project-controls-lead-b2841f12-68d5-4f55-8d69-c0a8eebc1830?utm_source=github&utm_medium=list&utm_campaign=houston) |
 | [Oportun](https://warmada.com/companies/oportun?utm_source=github&utm_medium=list&utm_campaign=houston) | Bilingual English and Spanish Store Team Leader (R14401) | Houston, TX | Dec 14 | [Apply](https://job-boards.greenhouse.io/oportun/jobs/4764173005) · [Find the hiring manager](https://warmada.com/job/oportun-bilingual-english-and-spanish-store-team-leader-r14401-5dc0fafe-59ab-4f4d-9845-8c176dc63a79?utm_source=github&utm_medium=list&utm_campaign=houston) |
-| [Cloudflare](https://warmada.com/companies/cloudflare?utm_source=github&utm_medium=list&utm_campaign=houston) | Manager, Customer Engineering - Central | Austin, TX; Dallas, TX; Houston, TX | Dec 14 | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8465630?gh_jid=8465630) · [Find the hiring manager](https://warmada.com/job/cloudflare-manager-customer-engineering-central-3b876cfd-0f95-4821-84f0-ffd6e1960269?utm_source=github&utm_medium=list&utm_campaign=houston) |
-| [Cherry Bekaert](https://warmada.com/companies/cherry-bekaert?utm_source=github&utm_medium=list&utm_campaign=houston) | Seasonal Administrative Assistant | Houston, TX | Dec 14 | [Apply](https://cbh.wd12.myworkdayjobs.com/CherryBekaert/job/Houston-TX/Seasonal-Administrative-Assistant_JR101515-1) · [Find the hiring manager](https://warmada.com/job/cherry-bekaert-seasonal-administrative-assistant-a31726fa-83e5-4cd9-a8c6-1d415fd2cffd?utm_source=github&utm_medium=list&utm_campaign=houston) |
